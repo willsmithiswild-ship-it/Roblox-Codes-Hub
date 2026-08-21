@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website name shown in the browser tab -->
+    <title>Roblox Codes Hub - Roblox Game Codes</title>
+
+    <!-- Search engine information -->
+    <meta
+        name="description"
+        content="Roblox Codes Hub - Find active Roblox game codes, rewards, and the latest codes for your favorite Roblox games."
+    >
+
+    <meta
+        name="keywords"
+        content="Roblox codes, Roblox game codes, Roblox promo codes, active Roblox codes, Roblox Codes Hub"
+    >
+
+    <meta name="robots" content="index, follow">
+
+    <!-- Website logo / browser tab icon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <span>R</span> Codes Hub
+    </div>
+
+    <nav>
+        <a href="#games">Games</a>
+        <a href="#codes">Codes</a>
+        <button id="refreshBtn" class="refresh-btn">↻ Refresh Codes</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+
+        <div class="badge">🎁 ROBLOX CODES</div>
+
+        <h1>
+            Find the latest<br>
+            <span>Roblox codes.</span>
+        </h1>
+
+        <p>
+            Discover active codes, copy them instantly,
+            and keep up with new rewards.
+        </p>
+
+        <div class="search-box">
+            <span>🔎</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for a Roblox game..."
+                autocomplete="off"
+            >
+        </div>
+
+    </div>
+</section>
+
+<main>
+
+    <section id="games" class="section">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="small-title">BROWSE</p>
+                <h2>Popular Games</h2>
+            </div>
+
+            <span id="gameCount" class="count"></span>
+
+        </div>
+
+        <div id="gameGrid" class="game-grid"></div>
+
+    </section>
+
+
+    <section id="codes" class="section codes-section">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="small-title">CODES</p>
+                <h2 id="selectedGameTitle">
+                    All Active Codes
+                </h2>
+            </div>
+
+            <button id="showAllBtn" class="secondary-btn">
+                Show All
+            </button>
+
+        </div>
+
+        <div id="codesContainer" class="codes-container"></div>
+
+    </section>
+
+</main>
+
+
+<div id="toast" class="toast">
+    Code copied!
+</div>
+
+
+<footer>
+
+    <div class="footer-logo">
+        🎮 Roblox Codes Hub
+    </div>
+
+    <p>
+        Community code database. Not affiliated with Roblox Corporation.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
